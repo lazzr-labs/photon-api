@@ -1,6 +1,6 @@
 # !/bin/bash
 
-docker_tag="ute1793650741"
+docker_tag="ute1797619690"
 epoch_time="ute$(date +%s)"
 
 files=(
